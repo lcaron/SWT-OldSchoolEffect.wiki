@@ -3,6 +3,10 @@ Welcome to the SWT-OldSchoolEffect wiki!
 This page describes the different proposed effects.
 
 # Blob
+
+The blob effect is composed of a shade that grows.
+![](images/blob.png)
+
 # Bump
 # BurningSea
 # Copper
