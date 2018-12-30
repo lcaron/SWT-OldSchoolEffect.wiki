@@ -8,28 +8,126 @@ The blob effect is composed of a shade that grows.
 ![](images/blob.png)
 
 # Bump
+
+Bump mapping is a classical effect, based on a grey image on which we apply a light effect.
+![](images/bump.png)
+
 # BurningSea
+
+A fire and reflection effet combined.
+![](images/burningsea.png)
+
 # Copper
+
+The copper effect (dancing bars) is a basic effect for intros and demos on Atari ST and Amiga.
+![](images/coppers.png)
+
 # Dancing
+
+A 3D effect with (ou without) light shading.
+![](images/dancing.png)
+
 # Explosion
+
+A firework effect.
+![](images/explosion.png)
+
 # Fire
+
+A fire effect.
+![](images/fire.png)
+
 # Flattext
+
+A simple texture effect.
+![](images/flattext.png)
+
 # Lake
+
+A reflection effect. Many demos or videogames (Chambers of Shaolin, Killing Game Show) used this effect
+![](images/lake.png)
+
 # Lens
+
+An image on which a Lens is displayed (remember Second Reality ?)
+![](images/lens.png)
+
 # Moire
+
+An effect with circle that can cause headaches. Budbrain (Amiga) were the first team that implemented this effect on Amiga.
+![](images/moire.png)
+
 # Rayfilter
+
+Some filter on image. The block effect was used by the magic Cryo Team for Dune.
+![](images/rayfilter.png)
+
 # Ripple
+
+Move you mouse on the image and see the waves.
+![](images/ripple.png)
+
 # Rotozoom
+
+The rotozoom effect is a combination of zoom and rotation effect. The most beautiful ones have been coded by Future Crew (Second Reality again) and Sanity (World of Commodore 92).
+![](images/rotozoom.png)
+
 # Scrolls
+
+Well... If a demo had not a scroll, it was not a demo :(
+![](images/scroll.png)
+
 # ShadeBobs
+
+Shadebobs if a nice effect based on XOR operations. Harwired (Amiga) contains the most beautiful shadedbobs effects.
+![](images/shadebobs.png)
+
 # SineScroll
+
+Another VERY classical screen: a starfield and a scroll on a curved (sin) line.
+![](images/sinescroll.png)
+
 # Sinewave
+
+Let's dance !
+![](images/sinewabe.png)
+
 # Sky2
+
+A combinaison of multiple effects (worm, textures, scroll)
+![](images/sky2.png)
+
 # SpecialImage
+
+I think I've seen a dentro in which this effect was present, but I don't remember the team that coded this dentro (Medway Boys maybe).
+![](images/specialimage.png)
+
 # Starfield
+
+If you wanted to learn Assembly on Atari ST, you had to start to code a Starfield.
+![](images/starfield.png)
+
 # Tunnel
+
+Let's explore a tunnel.
+![](images/tunnel.png)
+
 # UnlimitedBalls
-# Vowel
+
+A trick to display millions of sprite. I discovered this effect thanks to Oxygene (Atari ST).
+![](images/unlimitedballs.png)
+
+# Voxel
+
+The voxel 3D representation was a revolution. Comanche, an heli simulator was the first game to implement this technic.
+![](images/voxel.png)
+
 # Wave
+
+Another distortion effect.
+![](images/wave.png)
+
 # Wobble
 
+Distortion effect on an image.
+![](images/wobble.png)
