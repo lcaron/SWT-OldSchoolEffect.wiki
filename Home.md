@@ -30,11 +30,13 @@ A 3D effect with (ou without) light shading.
 # Explosion
 
 A firework effect.
+
 ![](images/explosion.png)
 
 # Fire
 
 A fire effect.
+
 ![](images/fire.png)
 
 # Flattext
@@ -44,7 +46,8 @@ A simple texture effect.
 
 # Lake
 
-A reflection effect. Many demos or videogames (Chambers of Shaolin, Killing Game Show) used this effect
+A reflection effect. Many demos or videogames (Chambers of Shaolin, Killing Game Show) used this effect.
+
 ![](images/lake.png)
 
 # Lens
@@ -55,6 +58,7 @@ An image on which a Lens is displayed (remember Second Reality ?)
 # Moire
 
 An effect with circle that can cause headaches. Budbrain (Amiga) were the first team that implemented this effect on Amiga.
+
 ![](images/moire.png)
 
 # Rayfilter
@@ -79,7 +83,8 @@ Well... If a demo had not a scroll, it was not a demo :(
 
 # ShadeBobs
 
-Shadebobs if a nice effect based on XOR operations. Harwired (Amiga) contains the most beautiful shadedbobs effects.
+Shadebobs if a nice effect based on XOR operations. Harwired (Amiga) contained the most beautiful shadedbobs effects ever.
+
 ![](images/shadebobs.png)
 
 # SineScroll
@@ -90,7 +95,7 @@ Another VERY classical screen: a starfield and a scroll on a curved (sin) line.
 # Sinewave
 
 Let's dance !
-![](images/sinewabe.png)
+![](images/sinewave.png)
 
 # Sky2
 
@@ -100,6 +105,7 @@ A combinaison of multiple effects (worm, textures, scroll)
 # SpecialImage
 
 I think I've seen a dentro in which this effect was present, but I don't remember the team that coded this dentro (Medway Boys maybe).
+
 ![](images/specialimage.png)
 
 # Starfield
@@ -110,6 +116,7 @@ If you wanted to learn Assembly on Atari ST, you had to start to code a Starfiel
 # Tunnel
 
 Let's explore a tunnel.
+
 ![](images/tunnel.png)
 
 # UnlimitedBalls
@@ -130,4 +137,5 @@ Another distortion effect.
 # Wobble
 
 Distortion effect on an image.
+
 ![](images/wobble.png)
