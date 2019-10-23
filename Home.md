@@ -61,6 +61,18 @@ An effect with circle that can cause headaches. Budbrain (Amiga) were the first 
 
 ![](images/moire.png)
 
+# Plasma (new)
+
+A psychedelic effect, classic but magic. My favorite ones have been developped by Sanity for the **ARTE Demo** (Amiga)
+
+![](images/plasma.png)
+
+# Rasterbars (new)
+
+Another classical effet, simple but funny
+
+![](images/rasterbars.png)
+
 # Rayfilter
 
 Some filter on image. The block effect was used by the magic Cryo Team for Dune.
@@ -119,6 +131,12 @@ Let's explore a tunnel.
 
 ![](images/tunnel.png)
 
+# Twister (new)
+
+An effet that appeared lately in the demoscene. My favorite screen is an ST one (**Hot stuff** by Dune).
+
+![](images/twister.png)
+
 # UnlimitedBalls
 
 A trick to display millions of sprite. I discovered this effect thanks to Oxygene (Atari ST).
@@ -128,6 +146,12 @@ A trick to display millions of sprite. I discovered this effect thanks to Oxygen
 
 The voxel 3D representation was a revolution. Comanche, an heli simulator was the first game to implement this technic.
 ![](images/voxel.png)
+
+# Warp (new)
+
+I remember that I discovered this effect in **World of Commodore** (92), and it was a real shock. Sanity was one of the best demo coder team on Amiga
+
+![](images/warp.png)
 
 # Wave
 
@@ -139,3 +163,9 @@ Another distortion effect.
 Distortion effect on an image.
 
 ![](images/wobble.png)
+
+# Wormhole (new)
+
+If I was impressed by the technical prowesses in UNREAL (Future Crew), I was a little bit disappointed because it was too "classical" : scrollings, palette trick to display thousands of colors... And the wormhole screen appeared. Whooo, I've never seen this before. 
+
+![](images/wormhole.png)
