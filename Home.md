@@ -55,6 +55,11 @@ A reflection effect. Many demos or videogames (Chambers of Shaolin, Killing Game
 An image on which a Lens is displayed (remember Second Reality ?)
 ![](images/lens.png)
 
+# Mandelbrot
+
+The classical Mandelbrot graph
+![](images/mandelbrot.png)
+
 # Moire
 
 An effect with circle that can cause headaches. Budbrain (Amiga) were the first team that implemented this effect on Amiga.
