@@ -112,6 +112,7 @@ Another VERY classical screen: a starfield and a scroll on a curved (sin) line.
 # Sinewave
 
 Let's dance !
+
 ![](images/sinewave.png)
 
 # Sky2
