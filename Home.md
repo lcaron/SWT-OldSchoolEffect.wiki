@@ -47,12 +47,12 @@ A simple texture effect.
 # Lake
 
 A reflection effect. Many demos or videogames (Chambers of Shaolin, Killing Game Show) used this effect.
-
 ![](images/lake.png)
 
 # Lens
 
 An image on which a Lens is displayed (remember Second Reality ?)
+
 ![](images/lens.png)
 
 # Mandelbrot
